@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <channel>
+        <title>Remark Updates</title>
+        <description>Most recent changes with links to updates.</description>
+        <language>en</language>
+        <item>
+            <title>Version 2.0.1</title>
+            <pubDate>Tue, 21 Apr 2026 21:25:20 +0000</pubDate>
+            <sparkle:version>2.0.1</sparkle:version>
+            <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/M11029/flow-updates/releases/download/v2.0.1/Remark.dmg"
+                sparkle:edSignature="F3OxOW84jbfGncLPAkEg5WWJwIX1jJN5xPWYgZiS0o1QRL0gCrupH4+rMa9VSo6w99dzZj8UCaNwwZjloVJZCQ=="
+                length="8083690"
+                type="application/octet-stream"
+                sparkle:version="2.0.1"
+                sparkle:shortVersionString="2.0.1" />
+        </item>
+    </channel>
+</rss>
